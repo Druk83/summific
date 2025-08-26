@@ -1,0 +1,58 @@
+# Игнорируем исходный код и артефакты разработки
+/src/
+
+
+Cargo.toml
+Cargo.lock
+build.rs
+.ignore
+
+DISTRIBUTION.md
+
+INSTALL.md
+README.md
+resources.rc
+*.pdb
+
+# Файлы разработки
+final_launcher.bat
+install_context_menu.bat
+reinstall_context_menu.bat
+create_distribution.bat
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.tmp
+*.temp
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Логи и базы данных
+*.log
+*.sqlite
+*.db
+
+# OS файлы
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Локальная разработка
+*.local
+.env
+*.bak
+
+# Сохраняем только готовую дистрибуцию
+!/Summific-Distribution/
+!/README.md
+!/LICENSE
